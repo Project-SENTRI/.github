@@ -1,6 +1,7 @@
 # Project SENTRI
-
-### Student-led initiative advancing awareness of safe, secure, and responsible AI.
+#### Shaping Ethical Narratives for Trustworthy and Responsible Intelligence
+---
+### --> Student-led initiative advancing awareness of safe, secure, and responsible AI.
 
 ## Mission
 Project SENTRI exists to make discussions around AI safety, AI security, and responsible AI more accessible to students and the broader technical community.
