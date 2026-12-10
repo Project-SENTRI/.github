@@ -1,60 +1,68 @@
 # Project SENTRI
 #### Shaping Ethical Narratives for Trustworthy and Responsible Intelligence
----
-### --> Student-led initiative advancing awareness of safe, secure, and responsible AI.
+
+**An independent, student-led initiative advancing understanding of AI safety, AI security, and responsible AI.**
 
 ## Mission
-Project SENTRI exists to make discussions around AI safety, AI security, and responsible AI more accessible to students and the broader technical community.
-We aim to bridge the gap between rapidly evolving AI research and the people who want to understand it by curating reliable resources, summarizing research, building open-source projects, and fostering thoughtful discussion.
+Project SENTRI makes the technical, societal, and governance challenges of artificial intelligence more understandable and accessible to students and the wider technical community. We curate reliable resources, synthesize research, explore technical questions, develop educational and open-source projects, and encourage informed discussion.
 
 ## Vision
-We envision a future where understanding AI safety and responsible AI is accessible to every student, regardless of their background.
-By building openly and collaboratively, we hope to encourage a new generation of technically informed and responsible AI practitioners.
+A future in which every student can engage critically and responsibly with artificial intelligence, regardless of prior technical background.
 
-## What We Do
-### Research Accessibility
-We summarize technical papers, reports, and developments in AI safety and AI security into clear, accessible resources.
-### Open Resources
-We maintain curated collections of papers, tools, courses, datasets, and learning materials to help students navigate the field.
-### Open-Source Projects
-We develop community-driven tools and resources that encourage responsible AI development and security awareness.
-### Community
-We encourage discussion, collaboration, and contributions from students, developers, researchers, and anyone interested in responsible AI.
+## What SENTRI Is
+Project SENTRI is an independent, student-led educational, research, and technical initiative. It is not a company, certification body, regulator, academic institution, or peer-review service. Materials published under the project are not automatically peer-reviewed or independently validated. We describe the scope and review status of each output transparently.
+
+## What SENTRI Is Not: AI Bias Is Not the Whole Scope
+SENTRI is **not an AI-bias-only initiative**. Algorithmic bias and fairness are important topics within responsible AI, but they represent only part of a much broader field.
+
+Our work also considers system reliability, robustness, alignment, evaluation, adversarial vulnerabilities, prompt injection, tool misuse, agentic-system risks, privacy, security, human oversight, governance, and responsible deployment. We do not oppose AI development; we support informed, evidence-led understanding of its benefits, limitations, and risks.
 
 ## Areas of Interest
-- AI Safety
-- AI Security
-- Responsible AI
-- LLM Security
-- AI Governance
-- AI Risk
-- Open-source Research
+- **AI Safety:** reliability, alignment, evaluation, robustness, oversight, and risk reduction.
+- **AI Security:** adversarial threats, prompt injection, tool misuse, data exposure, and secure system design.
+- **Responsible AI:** accountability, transparency, privacy, fairness, governance, and human impact.
+- **Agentic AI:** autonomy, tool use, multi-step workflows, and human control.
+- **Research and public understanding:** accessible synthesis of technical research, incidents, standards, and policy developments.
+
+These areas overlap. We avoid treating any one topic as a substitute for the whole field.
+
+## What We Do
+### Research and Analysis
+We conduct literature reviews, technical analyses, research summaries, and investigations. Each output should state its methodology, sources, limitations, and review status.
+
+### Curated Knowledge
+We maintain an organized index of research papers, datasets, benchmarks, tools, frameworks, courses, organizations, and learning materials. Inclusion is not an endorsement.
+
+### Technical and Educational Projects
+We explore concepts through documented prototypes, demonstrations, learning resources, workshops, and open-source work. Projects must describe their intended use, limitations, and relevant safety considerations.
+
+### Community and Outreach
+We encourage thoughtful discussion and make complex AI topics more accessible to students and the broader technical community.
 
 ## Principles
-Project SENTRI is guided by five principles:
-- **Evidence** — Prioritizing reliable sources and technical accuracy.
-- **Accessibility** — Making complex topics easier to approach without oversimplifying them.
-- **Responsible Innovation** — Encouraging thoughtful and ethical AI development.
-- **Open Collaboration** — Building in public and welcoming contributions.
-- **Continuous Learning** — Recognizing that AI is a rapidly evolving field where everyone is learning.
+- **Evidence before assertion:** distinguish sourced facts from interpretation, hypotheses, and opinion.
+- **Accuracy before volume:** prefer careful, verifiable work over frequent low-quality output.
+- **Transparency:** disclose uncertainty, limitations, conflicts of interest, and corrections.
+- **Accessibility without distortion:** explain complex ideas clearly without removing important nuance.
+- **Responsible experimentation:** use proportionate safeguards and avoid enabling harmful activity.
+- **Intellectual honesty:** represent opposing evidence and uncertainty fairly.
+- **Continuous revision:** update material when credible new evidence changes the picture.
 
-## Contributing
-Project SENTRI is an open initiative.
-Whether you're a student, developer, researcher, educator, or designer, there are many ways to contribute: from improving documentation and summarizing research to building open-source tools and suggesting resources.
-We welcome constructive contributions from anyone interested in advancing responsible AI.
+## How Contributions Work
+Contributions are coordinated **through a manual appeal to the SENTRI team on the official Discord server**. Contributors do not receive GitHub write access and are not asked to fork repositories, open pull requests, or submit changes directly to GitHub.
+
+A maintainer reviews the proposal, may request clarification or source material, and decides whether to accept it. If accepted, an authorized maintainer independently verifies and incorporates the material into the appropriate repository. Contributors receive clear credit where appropriate, subject to their preferred public attribution and the nature of the contribution.
+
+This process protects repository integrity, keeps publishing permissions centralized, and does not guarantee acceptance. Do not send credentials, private keys, confidential personal data, or sensitive vulnerability details through ordinary Discord channels.
 
 ## Repositories
-Project SENTRI is organized into dedicated repositories that support our mission of advancing awareness of safe, secure, and responsible AI.
-
-| Repository | Description |
-|------------|-------------|
-| **Website** | Source code and documentation for the official Project SENTRI website. |
-| **Research** | Literature reviews, research summaries, technical analyses, and future publications. |
-| **Library** | A curated collection of papers, books, courses, tools, datasets, organizations, and other reference materials. |
-| **Projects** | Open-source tools, demonstrations, prototypes, and technical initiatives developed under Project SENTRI. |
-| **Resources** | Guides, roadmaps, templates, workshop materials, and educational resources. |
-| **Community** | Contribution guidelines, governance, discussions, community documentation, and collaboration resources. |
+| Repository | Purpose |
+|---|---|
+| [Website](https://github.com/Project-SENTRI/project-sentri.github.io) | Official public website |
+| [Research](https://github.com/Project-SENTRI/research) | Research projects, literature reviews, technical analyses, and methodology |
+| [Library](https://github.com/Project-SENTRI/library) | Curated research and learning resources |
+| [Projects](https://github.com/Project-SENTRI/projects) | Educational initiatives, technical demonstrations, and collaborations |
+| [Organization](https://github.com/Project-SENTRI/.github) | Identity, governance, contribution, and security guidance |
 
 ---
-Project SENTRI is an independent, student-led open initiative.
-We believe responsible AI begins with informed communities.
+Project SENTRI is an independent, student-led initiative. Responsible AI begins with informed people.
